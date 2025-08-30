@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Manish Lohar | Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600&display=swap" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: 'Orbitron', sans-serif;
+      background: url('beautiful girl.jpg') no-repeat center center fixed;
+      background-size: cover;
+      color: #7fffd4;
+    }
+
+    nav {
+      background: rgba(0, 0, 0, 0.85);
+      display: flex;
+      justify-content: center;
+      gap: 2rem;
+      padding: 1rem;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    nav a {
+      color: #00f0ff;
+      text-decoration: none;
+      font-weight: bold;
+      text-shadow: 0 0 10px #00f0ff, 0 0 20px #00f0ff;
+      transition: color 0.3s ease, transform 0.3s ease;
+    }
+
+    nav a:hover {
+      color: #7fffd4;
+      transform: scale(1.1);
+    }
+
+    header {
+      height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      background: rgba(0,0,0,0.5);
+    }
+
+    header h1 {
+      font-size: 3rem;
+      color: #00f0ff;
+      text-shadow: 0 0 10px #00f0ff, 0 0 20px #00f0ff;
+      animation: glow 3s ease-in-out infinite alternate, fadeSlide 2s ease forwards;
+    }
+
+    @keyframes glow {
+      from { text-shadow: 0 0 10px #00f0ff, 0 0 20px #00f0ff; }
+      to { text-shadow: 0 0 20px #7fffd4, 0 0 40px #00f0ff; }
+    }
+
+    @keyframes fadeSlide {
+      0% { opacity: 0; transform: translateY(30px); }
+      100% { opacity: 1; transform: translateY(0); }
+    }
+
+    section {
+      padding: 4rem 2rem;
+      max-width: 1200px;
+      margin: auto;
+      background: rgba(0,0,0,0.6);
+      margin-bottom: 2rem;
+      border-radius: 10px;
+      animation: fadeIn 1.5s ease forwards;
+    }
+
+    @keyframes fadeIn {
+      0% { opacity: 0; transform: translateY(30px); }
+      100% { opacity: 1; transform: translateY(0); }
+    }
+
+    h2 {
+      font-size: 2rem;
+      margin-bottom: 1rem;
+      border-left: 5px solid #00f0ff;
+      padding-left: 1rem;
+      animation: slideGlow 2s ease-in-out forwards;
+    }
+
+    @keyframes slideGlow {
+      0% { opacity: 0; transform: translateX(-50px); }
+      100% { opacity: 1; transform: translateX(0); }
+    }
+
+    iframe {
+      width: 100%;
+      height: 315px;
+      border: none;
+      margin-bottom: 2rem;
+      box-shadow: 0 0 10px #00f0ff;
+      animation: fadeIn 2s ease;
+    }
+
+    footer {
+      text-align: center;
+      padding: 2rem;
+      background: #111;
+      color: #555;
+      animation: fadeIn 2s ease;
+    }
+
+    a {
+      color: #00f0ff;
+      text-shadow: 0 0 10px #00f0ff, 0 0 20px #00f0ff;
+      font-weight: bold;
+      text-decoration: none;
+      transition: all 0.3s ease;
+    }
+
+    a:hover {
+      text-shadow: 0 0 15px #00f0ff, 0 0 25px #00f0ff;
+      color: #7fffd4;
+    }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <a href="#about">About</a>
+    <a href="#showreels">Showreels</a>
+    <a href="#resume">Resume</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <header>
+    <h1>Manish Lohar<br>3D Modeler & 2D Concept Artist</h1>
+  </header>
+
+  <section id="about">
+    <h2>About Me</h2>
+    <p>Experienced 3D Modeler skilled in creating detailed models for diverse industries using tools like Blender, Maya, and ZBrush. Proficient in modeling, texturing, UV mapping, and lighting. Strong attention to detail and ability to translate concepts into high-quality 3D assets.</p>
+  </section>
+
+  <section id="showreels">
+    <h2>Showreels</h2>
+    <p><strong>3D Modeling & Texturing Showreel:</strong></p>
+    <iframe src="https://drive.google.com/file/d/1lvPKIorahcartM1Mi3GRPiDlLELFIxOx/preview" allowfullscreen></iframe>
+
+    <p><strong>2D Concept Art Showreel:</strong></p>
+    <iframe src="https://drive.google.com/file/d/1pnJy5PtoO347KeWHGxh9RmgomPXBuIUG/preview" allowfullscreen></iframe>
+  </section>
+
+  <section id="resume">
+    <h2>Resume</h2>
+    <p><strong>Name:</strong> Manish Sarjerao Lohar</p>
+    <p><strong>DOB:</strong> 04-05-2003</p>
+    <p><strong>Email:</strong> Manishrhyno01@gmail.com</p>
+    <p><strong>Phone:</strong> 9021997635 / 9022181836</p>
+    <p><strong>ArtStation:</strong> <a href="https://manish25707.artstation.com" target="_blank">manish25707.artstation.com</a></p>
+
+    <h3>Skills</h3>
+    <ul>
+      <li>3D Modeling (Blender, Maya, ZBrush)</li>
+      <li>Texturing, UV Mapping, Rendering</li>
+      <li>2D Concept Art</li>
+      <li>Substance Painter, Photoshop, Marmoset Toolbag</li>
+      <li>3D Character Modeling (Organic & Hard Surface)</li>
+      <li>Clay Modeling</li>
+    </ul>
+
+    <h3>Experience</h3>
+    <p><strong>Freelance Illustrator – Headfone (Apr 2025)</strong><br>
+    Created storyboards, backgrounds, and characters for multiple scenes on a global content generation platform.</p>
+
+    <h3>Education</h3>
+    <p>GD Art – Kalavishwa Mahavidyalaya (2019–2024)</p>
+    <p>Diploma in 3D Modeling & Texturing (June–Nov 2024)</p>
+
+    <h3>Languages</h3>
+    <p>English, Hindi, Marathi</p>
+
+    <h3>Extra Activities</h3>
+    <p>2D Concept Art Drawing, Clay Modeling</p>
+
+    <a class="resume-button" href="RESUME.pdf" target="_blank">View Full Resume (PDF)</a>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <p>Email: <a href="mailto:Manishrhyno01@gmail.com">Manishrhyno01@gmail.com</a></p>
+    <p>Phone: <a href="tel:+919021997635">9021997635</a> / <a href="tel:+919022181836">9022181836</a></p>
+    <p>ArtStation: <a href="https://manish25707.artstation.com" target="_blank">manish25707.artstation.com</a></p>
+  </section>
+
+  <footer>
+    &copy; 2025 Manish Lohar. All Rights Reserved.
+  </footer>
+
+</body>
+</html>
